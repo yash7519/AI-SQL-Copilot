@@ -15,7 +15,7 @@ CREATE TABLE products (
 );
 
 CREATE TABLE order_items (
-    order_id INTEGER PRIMARY KEYS,
+    order_id INTEGER PRIMARY KEY,
     customer_id INTEGER,
     order_date DATE,
     status TEXT,
